@@ -1,0 +1,18 @@
+/* Hero Section */
+.service-hero {
+  background: url("https://images.unsplash.com/photo-1503376780353-7e6692767b70")
+    center/cover no-repeat;
+  height: 60vh;
+  position: relative;
+}
+.service-hero::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+/* Service Cards */

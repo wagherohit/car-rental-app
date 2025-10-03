@@ -1,0 +1,125 @@
+.why-choose-us {
+  background: #0f1724; /* same dark base as portfolio */
+  padding: 60px 20px;
+}
+
+.highlight {
+  background: linear-gradient(90deg, #7c3aed, #06b6d4);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.feature-card {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.01));
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  box-shadow: 0 6px 20px rgba(2, 6, 23, 0.6);
+  transition: all 0.3s ease-in-out;
+  color: #e6eef8;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  background: linear-gradient(135deg, #7c3aed44, #06b6d444);
+  border-color: rgba(124, 58, 237, 0.4);
+  box-shadow: 0 10px 28px rgba(6, 182, 212, 0.25);
+}
+
+.feature-icon {
+  font-size: 2.6rem;
+  background: linear-gradient(135deg, #7c3aed, #06b6d4);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin-bottom: 12px;
+  transition: transform 0.3s;
+}
+
+.feature-card:hover .feature-icon {
+  transform: scale(1.2);
+}
+
+.feature-card h5 {
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.feature-card p {
+  color: rgba(230, 238, 248, 0.75);
+  font-size: 0.9rem;
+}
+
+/* ****************************************************** */
+
+
+.footer {
+  background-color: #444; 
+  color: #fff;
+}
+
+.footer h5, .footer h3 {
+  color: #fff;
+}
+
+.footer-link {
+  color: #f1f1f1;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-link:hover {
+  color: #dce2dc; /* lighter green-gray */
+}
+
+.footer-social {
+  font-size: 1.2rem;
+  color: #fff;
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+.footer-social:hover {
+  color: #dce2dc;
+}
+
+
+
+/* *********************************************** */
+
+/* LoginForm.css */
+.login-container {
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+  background: #333;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.login-card {
+  background-color: #fff;
+  padding: 40px 30px;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.login-title {
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.login-subtitle {
+  color: #666;
+  margin-bottom: 30px;
+  font-size: 0.9rem;
+}
+
+
+
+
+

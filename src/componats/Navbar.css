@@ -1,0 +1,99 @@
+#navbarNav{
+    justify-content: space-around;
+    
+}
+#navbarNav li{
+  margin-left: 50px;
+  padding: 50px;
+}
+
+#navbarNav a{
+    border-top: 1px solid #4444;
+    padding: 10px;
+    color: #4444;
+    font-weight: 300;
+
+}
+#navbarNav a:hover{
+    border-top: 1px solid #000;
+    color: #000;
+}
+.navbtn button{
+    border-radius: 50px;
+    padding: 10px 20px ;
+    margin: 15px;
+}
+.navbtn i{
+    border: 1px solid #444;
+    padding: 8px;
+    border-radius: 50%;
+}
+
+/* ********************************************* */
+/* Navbar.css */
+
+/* Default desktop styles */
+.navbar .form-control {
+  width: 220px;
+}
+
+/* ✅ On tablets/smaller screens */
+@media (max-width: 992px) {
+  .navbar .form-control {
+    width: 160px;
+    font-size: 14px;
+  }
+
+  .navbar .input-group-text {
+    padding: 4px 6px;
+  }
+
+  .navbar img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .navbar span {
+    font-size: 14px;
+  }
+
+  .navbar .btn {
+    padding: 4px 10px;
+    font-size: 14px;
+  }
+}
+
+/* ✅ On mobile screens */
+
+
+/* Navbar.css */
+
+/* Make right section neat */
+.navbar .d-flex.align-items-center {
+  gap: 15px; /* space between search, profile, and buttons */
+}
+
+/* Keep search input a fixed size */
+.navbar .form-control {
+  width: 200px;
+  max-width: 220px;
+}
+
+/* Profile image neat on desktop */
+.navbar img {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Username aligned with image */
+.navbar span {
+  font-weight: 500;
+  margin-left: 5px;
+}
+
+/* Prevent overlap */
+.navbar .btn {
+  white-space: nowrap; /* keeps text in one line */
+}
