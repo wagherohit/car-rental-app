@@ -35,7 +35,7 @@ const AddCarForm = () => {
 
 
   try{
-      const response = await axios.post('http://localhost:3000/cars',data)
+      const response = await axios.post('https://car-rent-json.onrender.com/cars',data)
       console.log('data sent sucssesfully',response.data)
 
       setName(''),

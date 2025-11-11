@@ -23,7 +23,7 @@ const handleExploreClick = () => {
     const [currentIndex, setCurrentIndex] = useState(0);
   
     useEffect(() => {
-    axios.get(`http://localhost:3000/vehicles?type=${selectedCategory}`)
+    axios.get(`https://car-rent-json.onrender.com/vehicles?type=${selectedCategory}`)
       .then((res) => {
         setVehicles(res.data);
         setCurrentIndex(0);

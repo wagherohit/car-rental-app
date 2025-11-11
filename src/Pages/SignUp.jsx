@@ -34,7 +34,7 @@ const SignUp = () => {
 
     try {
       // Check if username already exists
-      const res = await axios.get('http://localhost:3000/Users');
+      const res = await axios.get('https://car-rent-json.onrender.com/Users');
       const users = res.data;
       const userExists = users.some(u => u.username === username);
       if (userExists) {
@@ -49,7 +49,7 @@ const SignUp = () => {
         profile: profileImage
       };
 
-      await axios.post('http://localhost:3000/Users', newUser);
+      await axios.post('https://car-rent-json.onrender.com/Users', newUser);
 
       navigate('/login'); // redirect to login page
     } catch (err) {

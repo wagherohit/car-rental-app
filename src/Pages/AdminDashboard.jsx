@@ -10,7 +10,7 @@ const AdminDashboard = () => {
   
     const getdata = async()=>{
       try{
-         const response = await axios.get("http://localhost:3000/cars")
+         const response = await axios.get("https://car-rent-json.onrender.com/cars")
      
   
       setBrands(response.data)
@@ -38,7 +38,7 @@ const AdminDashboard = () => {
     const result = brands.filter((car) => car.id !== id);
     setBrands(result);
 
-    await axios.delete(`http://localhost:3000/cars/${id}`);
+    await axios.delete(`https://car-rent-json.onrender.com/cars/${id}`);
   };
 
   return (

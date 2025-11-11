@@ -10,7 +10,7 @@ const CarDetails = () => {
   useEffect(() => {
     const fetchCarData = async () => {
       try {
-        const res = await axios.get(`http://localhost:3000/cars/${id}`);
+        const res = await axios.get(`https://car-rent-json.onrender.com/cars/${id}`);
         console.log(res.data)
        
 

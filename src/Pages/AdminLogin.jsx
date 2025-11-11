@@ -19,7 +19,7 @@ const AdminLogin = () => {
     e.preventDefault();
     try {
       // Get admin data from json-server
-      const res = await axios.get('http://localhost:3000/Admin'); 
+      const res = await axios.get('https://car-rent-json.onrender.com/Admin'); 
       const admins = res.data;
 
       // Find matching admin

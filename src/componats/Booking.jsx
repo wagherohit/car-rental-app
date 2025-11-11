@@ -18,7 +18,7 @@ const Booking = () => {
   useEffect(() => {
     const fetchCarData = async () => {
       try {
-        const res = await axios.get(`http://localhost:3000/cars/${id}`);
+        const res = await axios.get(`https://car-rent-json.onrender.com/cars/${id}`);
 
         // Parse/clean per-day rent (handles strings like "$1,000", "₹ 500", "1000")
         const rawRent = res.data?.perDayRent ?? 0;
@@ -77,7 +77,7 @@ const Booking = () => {
     };
 
     try {
-      await axios.post("http://localhost:3000/bookings", bookingData);
+      await axios.post("https://car-rent-json.onrender.com/bookings", bookingData);
       // ✅ Success state pass kar rahe hai
       navigate("/bookings", { state: { success: true } });
     } catch (err) {

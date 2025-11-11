@@ -7,7 +7,7 @@ const Model = ({ searchTerm }) => {   // ✅ receive searchTerm from Navbar
 
   const getdata = async () => {
     try {
-      const response = await axios.get("http://localhost:3000/cars");
+      const response = await axios.get("https://car-rent-json.onrender.com/cars");
       setBrands(response.data);
     } catch {
       console.log("error");

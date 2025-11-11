@@ -32,8 +32,8 @@ const BookingTable = () => {
   const fetchBookings = async () => {
     try {
       const [bookingRes, carRes] = await Promise.all([
-        axios.get("http://localhost:3000/bookings"),
-        axios.get("http://localhost:3000/cars"),
+        axios.get("https://car-rent-json.onrender.com/bookings"),
+        axios.get("https://car-rent-json.onrender.com/cars"),
       ]);
 
       const cars = carRes.data;
@@ -52,7 +52,7 @@ const BookingTable = () => {
           newStatus = "Completed";
           // delete completed booking
           updateRequests.push(
-            axios.delete(`http://localhost:3000/bookings/${b.id}`)
+            axios.delete(`https://car-rent-json.onrender.com/bookings/${b.id}`)
           );
           continue; // skip adding to table
         } else if (start > today) {
@@ -63,7 +63,7 @@ const BookingTable = () => {
 
         if (newStatus !== b.status) {
           updateRequests.push(
-            axios.patch(`http://localhost:3000/bookings/${b.id}`, {
+            axios.patch(`https://car-rent-json.onrender.com/bookings/${b.id}`, {
               status: newStatus,
             })
           );
